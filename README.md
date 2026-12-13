@@ -1,7 +1,7 @@
 # 📊 Vendor Analysis: End-to-End Data Analytics Project
 
 ## Power BI Dashboard Preview
-![Vendor Dashboard](Dashboard_Screenshots/image.png)
+![Dashboard](image.png)
 
 ---
 
